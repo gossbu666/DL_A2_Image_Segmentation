@@ -1,0 +1,15 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets (auto-downloaded by torchvision)
+data/
+
+# Model weights (large) -- keep results.csv, logs and plots
+*.pt
+*.pth
+
+# Notebook cruft
+.ipynb_checkpoints/
